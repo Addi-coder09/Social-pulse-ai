@@ -1,7 +1,7 @@
 # SocialPulse.ai - AI Social Media Marketing Agency (Assignment 4)
 
 Group: Ahsan Sharif (036) & Abdur Rehman (048)
-Live URL: _paste your Vercel URL here_  |  GitHub: _paste your repo link here_
+Live URL:  https://social-pulse-ai-eight.vercel.app/formValidation/048_abdurRehman.html
 
 Full-scale version of our A1-A3 website: HTML/CSS/JavaScript front end + serverless back end
 with an **AI agent**, **MongoDB Atlas** database, deployed on **Vercel**.
