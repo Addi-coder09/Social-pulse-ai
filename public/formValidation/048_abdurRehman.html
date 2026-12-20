@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI Creator Partnership - Abdur Rehman (048)</title>
+    <link rel="stylesheet" href="../index.css">
+    <link rel="stylesheet" href="048_abdurRehman.css">
+    <script src="../api.js" defer></script>
+    <script src="../index.js" defer></script>
+    <script src="../chat.js" defer></script>
+    <script src="048_abdurRehman.js" defer></script>
+</head>
+<body>
+    <header id="shared-navbar" class="navbar"></header>
+
+    <main>
+        <h2 class="section-title">AI Creator & Brand Partnership (Abdur Rehman - 048)</h2>
+        <section class="form-section">
+            <form id="abdur-partner-form" novalidate>
+                <div class="form-group">
+                    <label for="brandName">Brand / Creator Name *</label>
+                    <input type="text" id="brandName" placeholder="e.g. TechStudio PK">
+                    <span class="error-text" id="brandError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="contactEmail">Official Email *</label>
+                    <input type="email" id="contactEmail" placeholder="e.g. contact@techstudio.pk">
+                    <span class="error-text" id="contactEmailError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="postalCode">City Postal Code (5 Digits) *</label>
+                    <input type="text" id="postalCode" placeholder="e.g. 46000">
+                    <span class="error-text" id="postalError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="postsCount">Posts Needed Per Month (4 - 100) *</label>
+                    <input type="number" id="postsCount" placeholder="e.g. 15">
+                    <span class="error-text" id="postsError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="nicheSelect">Industry Niche *</label>
+                    <select id="nicheSelect">
+                        <option value="">-- Choose Niche --</option>
+                        <option value="fashion">Fashion & Apparel</option>
+                        <option value="tech">Tech & SaaS</option>
+                        <option value="food">Food & Hospitality</option>
+                    </select>
+                    <span class="error-text" id="nicheError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label>AI Add-Ons Required (Select at least one) *</label>
+                    <div class="checkbox-row">
+                        <label><input type="checkbox" name="addon" value="reels"> AI Reels Script</label>
+                        <label><input type="checkbox" name="addon" value="voiceover"> AI Voiceover</label>
+                        <label><input type="checkbox" name="addon" value="analytics"> Competitor Tracker</label>
+                    </div>
+                    <span class="error-text" id="addonError"></span>
+                </div>
+
+                <button type="submit" id="submit-btn" class="btn btn-primary" style="width: 100%;">Register Partnership</button>
+            </form>
+            <div id="partner-result" class="ai-result" hidden></div>
+        </section>
+    </main>
+
+    <footer id="shared-footer"></footer>
+</body>
+</html>

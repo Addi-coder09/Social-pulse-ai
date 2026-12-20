@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Packages & Order - SocialPulse</title>
+   <link rel="stylesheet" href="../../index.css">
+  <script src="../../api.js" defer></script>
+  <script src="../../index.js" defer></script>
+  <script src="../../chat.js" defer></script>
+  <script src="../js/packages.js" defer></script>
+</head>
+<body>
+
+   <header id="shared-navbar" class="navbar"></header>
+
+    <main>
+        <h2 class="section-title">Choose Your AI Service Plan</h2>
+
+        <!-- Filter & Sort Controls (Part 2.1 & 2.2) -->
+        <section class="controls-bar">
+            <input type="text" id="search-input" placeholder="Search AI packages..." class="control-input">
+            
+            <select id="category-filter" class="control-input">
+                <option value="All">All Categories</option>
+                <option value="Social Media">Social Media</option>
+                <option value="Paid Ads">Paid Ads</option>
+                <option value="Full Suite">Full Suite</option>
+            </select>
+
+            <select id="sort-select" class="control-input">
+                <option value="default">Sort By: Default</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="name-asc">Name: A to Z</option>
+            </select>
+        </section>
+
+        <!-- Dynamic cards container (JS injects the packages loaded from MongoDB here) -->
+        <section id="packages-container" class="grid-container"></section>
+
+        <!-- Live Cart / Quote Summary (Part 2.3: .find() & .reduce()) -->
+        <section id="quote-summary-box" class="ai-demo-section">
+            <div class="ai-box">
+                <h3>Your Selected Agency Plan Summary</h3>
+                <ul id="selected-list" style="margin: 10px 0 15px 20px; color: var(--text-muted);">
+                    <li>No packages selected yet. Click "Add to Plan" on any package above.</li>
+                </ul>
+                <p id="total-summary" style="font-weight: bold; color: var(--primary-color); font-size: 1.1rem;">
+                    Total Packages: 0 | Estimated Monthly Cost: $0
+                </p>
+                <button type="button" id="clear-plan-btn" class="btn btn-secondary" style="margin-top: 10px;">Clear Selection</button>
+            </div>
+        </section>
+
+                <!-- Booking Form Section -->
+        <h2 class="section-title" id="booking">Book a Strategy Call / Custom Order</h2>
+        <section class="form-section">
+            <form id="booking-form">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="category">Business Category</label>
+                    <select id="category" name="category">
+                        <option value="ecommerce">E-Commerce / Online Store</option>
+                        <option value="restaurant">Restaurant / Food</option>
+                        <option value="realestate">Real Estate</option>
+                        <option value="other">Other Business</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="notes">Campaign Requirements</label>
+                    <textarea id="notes" name="notes" rows="4" placeholder="Tell us about your business goals..."></textarea>
+                </div>
+
+                <button type="submit" id="booking-btn" class="btn btn-primary" style="width: 100%;">Submit Booking Request</button>
+            </form>
+            <div id="booking-result" class="ai-result" hidden></div>
+        </section>
+    </main>
+
+ <footer id="shared-footer"></footer>
+
+</body>
+</html>

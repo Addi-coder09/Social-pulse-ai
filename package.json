@@ -1,0 +1,14 @@
+{
+  "name": "socialpulse-ai",
+  "version": "4.0.0",
+  "description": "SocialPulse.ai - AI Social Media Marketing Agency (Assignment 4: AI agent + MongoDB Atlas + Vercel)",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "vercel dev",
+    "check": "node scripts/selftest.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.10.0"
+  }
+}

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+       <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>SocialPulse - AI Social Media Agency</title>
+   <link rel="stylesheet" href="index.css">
+   <script src="api.js" defer></script>
+   <script src="index.js" defer></script>
+   <script src="chat.js" defer></script>
+   <script src="home-ai.js" defer></script>
+
+</head>
+<body>
+
+<header id="shared-navbar" class="navbar"></header>
+
+    <main>
+       
+        <section class="hero">
+            <span class="ai-badge">POWERED BY SOCIALPULSE AI ENGINE </span>
+            <h1> Scale Your Business 10x with AI-Powered Marketing</h1>
+            <p>Automate audience targeting, generate high-converting ad visuals, and predict campaign ROI using our proprietary AI marketing suite.</p>
+            <div class="hero-btns">
+                <a href="pages/html/packages.html" class="btn btn-primary">Order AI Service</a>
+                <a href="pages/html/portfolio.html" class="btn btn-secondary">View Case Studies</a>
+            </div>
+        </section>
+
+        
+        <h2 class="section-title">Interactive AI Marketing Suite</h2>
+        <section class="ai-demo-section">
+            <div class="ai-box">
+                <h3>AI Strategy & Caption Generator</h3>
+                <p>Tell our AI agent about your business and get a live content strategy preview:</p>
+                <form id="ai-generator-form">
+                    <div class="form-group" style="margin-top: 15px;">
+                        <select id="gen-niche" class="ai-select" aria-label="Business niche">
+                            <option value="E-Commerce Apparel">E-Commerce Apparel (AI Content Plan)</option>
+                            <option value="Local Restaurant">Local Restaurant (AI Local Footfall Strategy)</option>
+                            <option value="Real Estate">Real Estate (AI High-Value Lead Gen)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="gen-name" class="ai-select" maxlength="80" placeholder="Business name (optional)" aria-label="Business name">
+                    </div>
+                    <div class="form-group">
+                        <input type="text" id="gen-details" class="ai-select" maxlength="300" placeholder="Anything we should know? e.g. target city, budget (optional)" aria-label="Extra details">
+                    </div>
+                    <button type="submit" id="gen-btn" class="btn btn-primary">Generate with AI</button>
+                </form>
+                <div id="gen-result" class="ai-result" hidden></div>
+            </div>
+        </section>
+
+        
+        <h2 class="section-title">Our AI Solution Stack</h2>
+        <section class="grid-container">
+            <article class="card">
+                <h3> AI Content & Copy Generation</h3>
+                <p>Automated caption writing, trending hashtag analysis, and multi-platform content scheduling optimized by machine learning.</p>
+            </article>
+            <article class="card">
+                <h3> Predictive Audience Analytics</h3>
+                <p>Machine-learning models that analyze competitor ad spend and predict the highest performing demographic targeting.</p>
+            </article>
+            <article class="card">
+                <h3> Automated Meta & TikTok Ad Scaling</h3>
+                <p>Continuous AI ad budget re-allocation to ensure maximum conversion rates and lowest cost-per-click (CPC).</p>
+            </article>
+        </section>
+        <!-- Agency Founders Section with Lazy Loaded Images -->
+        <h2 class="section-title">Meet Our Agency Founders</h2>
+        <section class="grid-container">
+            <article class="card" style="text-align: center;">
+                <img class="lazy-img team-photo" data-src="assets/images/ahsan.jpeg" alt="Ahsan Sharif - Co-Founder">
+                <h3>Ahsan Sharif</h3>
+                <p><strong>Roll No: 036</strong></p>
+                <p>Co-Founder & AI Strategy Architect</p>
+            </article>
+
+            <article class="card" style="text-align: center;">
+                <img class="lazy-img team-photo" data-src="assets/images/abdurRehman.jpeg" alt="Abdur Rehman - Co-Founder">
+                <h3>Abdur Rehman</h3>
+                <p><strong>Roll No: 048</strong></p>
+                <p>Co-Founder & Performance Campaign Lead</p>
+            </article>
+        </section>
+    </main>
+<footer id="shared-footer"></footer>
+
+</body>
+</html>
